@@ -1,6 +1,7 @@
 # Como usar o sonar
 
-`
-float lerSensorSonarLateral()
-float lerSensorSonarFrontal()
-`
+Para que possa ser acionado os motores com a biblioteca é necessário utilizar a função:
+
+`float lerSensorSonarLateral()`
+
+`float lerSensorSonarFrontal()`
