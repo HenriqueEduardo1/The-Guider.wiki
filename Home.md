@@ -9,3 +9,7 @@ Esse trabalho faz parte de um projeto integrador do IFRN campus Santa Cruz, com 
 ## Instalação da Biblioteca 
 
 A instalação da biblioteca na ide do Arduino poderá ser feita diretamente pela interface gráfica assim como também pela copia de arquivos para a pasta do Arduino. Para que a instalação ocorra corretamente, em ambos os casos, é necessário fazer o download da biblioteca do github através do [Link](https://github.com/IFRN-SC/robo_hardware.git), e escolhendo o branch The_Guider.
+
+
+
+[henrique](https://github.com/HenriqueEduardo1/The-Guider/wiki/qualquer)
