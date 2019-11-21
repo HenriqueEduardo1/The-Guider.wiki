@@ -23,5 +23,5 @@ void loop(){
 }
 ```
 
-Nas duas primeiras linhas do código são adicionadas duas bibliotecas `robo_hardware.h` e `Servo.h` estas duas bibliotecas são utilizadas pelo objeto `robo.` Nas linhas seguintes, dentro da função setup, está o comando `robo.configurar(false)` que é utilizado para realizar as configurações iniciais do objeto `robo.` Dentro da função loop está a chamada da função `robo.acionarMotores(50,50)` que almeja ligar ambos os motores com 50% da capacidade.
+Nas duas primeiras linhas do código são adicionadas duas bibliotecas `robo_hardware.h` e `Servo.h` estas duas bibliotecas são utilizadas pelo objeto `robo.` Nas linhas seguintes, dentro da função setup, está o comando `robo.configurar(false)` que faz as configurações iniciais do objeto `robo.` Dentro da função loop está a chamada a função `robo.acionarMotores(50,50)` que vai ligar os dois motores com 50% da capacidade.
 
