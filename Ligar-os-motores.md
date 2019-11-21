@@ -1,1 +1,8 @@
-kkk
+# Acionar os motores
+
+Para que possa ser acionado os motores com a biblioteca é necessário utilizar a função:
+
+`robo.acionarMotores(float a,float b);`
+
+A função acima pode acionar até dois motores DC. Os motores podem ser ligados ou desligados através dos valores que as variáveis a e b podem assumir. Quanto maior o valor das variáveis, mais rápido o robô vai se mover. Da mesma forma, quanto menor o valor das variáveis, o robô se moverá mais lento. E se os valores forem negativos, o robô se moverá para trás. Portanto, as variáveis podem assumir valores de -100.0 até 100.0 . 
+
