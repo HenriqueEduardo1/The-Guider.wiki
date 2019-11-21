@@ -1,6 +1,6 @@
 
 ***
-# Acionar os motores
+# Como acionar os motores
 
 Para que possa ser acionado os motores com a biblioteca é necessário utilizar a função:
 
