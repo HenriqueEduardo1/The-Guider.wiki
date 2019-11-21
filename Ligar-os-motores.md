@@ -1,3 +1,5 @@
+
+***
 # Acionar os motores
 
 Para que possa ser acionado os motores com a biblioteca é necessário utilizar a função:
@@ -8,7 +10,7 @@ A função acima pode acionar até dois motores DC. Os motores podem ser ligados
 
 ## Exemplo de utilização 
 
-`c++
+```c++
 #include <robo_hardware.h>
 #include <Servo.h>
 
@@ -19,5 +21,7 @@ void setup(){
 void loop(){
   robo.acionarMotores(50,50);
 }
-`
+```
+
+Nas duas primeiras linhas do código são adicionadas duas bibliotecas `robo_hardware.h` e `Servo.h` estas duas bibliotecas são utilizadas pelo objeto `robo.` Nas linhas seguintes, dentro da função setup, está o comando `robo.configurar(false)` que é utilizado para realizar as configurações iniciais do objeto `robo.` Dentro da função loop está a chamada da função `robo.acionarMotores(50,50)` que almeja ligar ambos os motores com 50% da capacidade.
 
