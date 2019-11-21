@@ -12,7 +12,7 @@ A instalação da biblioteca na ide do Arduino poderá ser feita diretamente pel
 
 ## Funcionalidades 
 
-1. [Motores](https://github.com/HenriqueEduardo1/The-Guider/wiki/Ligar-os-motores)
+1. [Ligar os motores](https://github.com/HenriqueEduardo1/The-Guider/wiki/Ligar-os-motores)
 2. [Sensor de refletância](https://github.com/HenriqueEduardo1/The-Guider/wiki/Sensor-de-reflet%C3%A2ncia)
 3. [Sensor de cor](https://github.com/HenriqueEduardo1/The-Guider/wiki/Sensor-de-cor)
 4. [Sensor sonar](https://github.com/HenriqueEduardo1/The-Guider/wiki/Sensor-sonar)
