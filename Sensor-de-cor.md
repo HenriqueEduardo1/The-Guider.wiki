@@ -1,4 +1,4 @@
-# Sensor de cor
+# Como usar o sensor de cor
 
 ## Sistema de cores
 
