@@ -32,4 +32,4 @@ A instalação da biblioteca na ide do Arduino poderá ser feita diretamente pel
 * [Placa de sensores](https://github.com/HenriqueEduardo1/placa_sensores)
 * [Placa de alimentação](https://github.com/IFRN-SC/placa_alimentacao)
 * [Placa shield](https://github.com/IFRN-SC/placa_shield)
-* [Projeto chassi] (https://github.com/HenriqueEduardo1/Chassi---The-Guider)
+* [Placa shield](https://github.com/HenriqueEduardo1/Chassi---The-Guider)
