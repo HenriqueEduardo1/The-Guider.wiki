@@ -26,3 +26,9 @@ A instalação da biblioteca na ide do Arduino poderá ser feita diretamente pel
 * [Como funciona o sensor sonar](https://www.youtube.com/watch?v=VxPB3zB1CgE)
 * [Como funciona o sensor de refletância](https://www.youtube.com/watch?v=qsAUWS4GXVQ)
 * [Como funciona o sensor de cor](https://www.youtube.com/watch?v=i9VKhDlgzLY)
+
+## Projetos
+
+* [Placa de sensores](https://github.com/HenriqueEduardo1/placa_sensores)
+* [Placa de alimentação](https://github.com/IFRN-SC/placa_alimentacao)
+* [Placa shield](https://github.com/IFRN-SC/placa_shield)
