@@ -20,3 +20,5 @@ A instalação da biblioteca na ide do Arduino poderá ser feita diretamente pel
 ## Exemplo de Instalação
 
 * [Vídeo](https://www.youtube.com/watch?v=C1U4KvMbhJk)
+
+## Vídeos didáticos auxiliares 
