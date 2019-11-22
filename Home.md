@@ -22,3 +22,7 @@ A instalação da biblioteca na ide do Arduino poderá ser feita diretamente pel
 * [Vídeo](https://www.youtube.com/watch?v=C1U4KvMbhJk)
 
 ## Vídeos didáticos auxiliares 
+* [Como fazer uma placa pcb](https://www.youtube.com/watch?v=FFAX4s1g_ag&t=2s)
+* [Como funciona o sensor sonar](https://www.youtube.com/watch?v=VxPB3zB1CgE)
+* [Como funciona o sensor de refletância](https://www.youtube.com/watch?v=qsAUWS4GXVQ)
+* [Como funciona o sensor de cor](https://www.youtube.com/watch?v=i9VKhDlgzLY)
