@@ -29,6 +29,7 @@ A instalação da biblioteca na ide do Arduino poderá ser feita diretamente pel
 
 ## Projetos
 
+* [Manual](https://drive.google.com/file/d/1_uVXlpWXrRKcTNwJ91VbKNQV9tdUHhF5/view?usp=sharing)
 * [Placa de sensores](https://github.com/HenriqueEduardo1/placa_sensores)
 * [Placa de alimentação](https://github.com/IFRN-SC/placa_alimentacao)
 * [Placa shield](https://github.com/IFRN-SC/placa_shield)
